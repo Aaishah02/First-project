@@ -1,0 +1,159 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+body{
+    min-height: 100vh;
+    width: 100%;
+    background-color: beige;
+    display: flex;
+    flex-direction: column;
+}
+
+header{
+    height: 30vh;
+    width: 100%;
+    background-color: aquamarine;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 30px;
+    position: fixed;
+}
+
+header h1{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bolder;
+    font-style: italic;
+    color: brown;
+    text-decoration: underline;
+    display: flex;
+    gap: 1rem;
+}
+
+header h1 img{
+   height: 40px;
+   width: 50px;
+}
+
+nav ul{
+    display: flex;
+    gap: 2rem;
+    list-style-type: none;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: black;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+}
+
+header button{
+    border: none;
+    height: 7vh;
+    width: 12vw;
+    background-color: rgb(236, 139, 139);
+    color: white;
+    font-weight: bold;
+    padding: 5px 15px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+
+#hero-section{
+    height: 70vh;
+    width: 100%;
+    background-image: url(./download.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    padding: 40px 20px;
+    
+}
+
+.hero-content{
+    height: inherit;
+    width: 50%;
+    
+    display: flex;
+    flex-direction: column;
+    color: aliceblue;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+
+.hero-content h1{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 3rem;
+    font-weight: bolder;
+    color: brown;
+}
+
+.hero-content p{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 2rem;
+    font-weight: bold;
+    color: black;
+}
+
+
+
+#product{
+    height: 60vh;
+    width: 100%;
+    background-color: aquamarine;
+    display: flex;
+    flex-direction: column;
+    padding: 50px 30px;
+    align-items: center;
+}
+
+#product h1{
+    font-family: 'Nunito';
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: white;
+}
+
+.product-cont{
+    height: inherit;
+    width: 100%;
+    
+    display: flex;
+    gap: 20px;
+    padding: 20px 20px;
+}
+
+.product-cont-items{
+    flex: 1;
+    background-color: whitesmoke;
+    border-radius: 20px;
+    padding: 10px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.product-cont-items h1{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 1.5rem;
+    font-weight: bolder;
+    color: black;
+}
+
+.product-cont-items p {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 2rem;
+    color: brown;
+}
+
+.fa-solid{
+    color: black;
+    font-size: 3rem;
+}
